@@ -80,11 +80,11 @@ experiences:
         - Built alerts-as-code: Terraform alerts migrated to Helm-deployed PrometheusRules with pint/promtool/yamllint CI
         - Led OpenTelemetry adoption: Jaeger to OTel Collector, tail sampling tuned; migrated observability to Coralogix
         - Supported JVM and Node.js libraries for OpenTelemetry and unified logging
-        - Migrated on-call from Opsgenie to incident.io with automated workflow; authored Terraform module for schedules and escalations, contributed to provider
-        - Made Backstage the on-call ownership source with component-based alert routing
-        - Refactored Terraform to company standards; moved observability to new layered stack, designed reusable layers
+        - Led company-wide on-call migration from Opsgenie to incident.io, cut over in one week, with automated workflow; authored Terraform module for schedules and escalations, contributed to provider
+        - Made Backstage the on-call ownership source with component-based alert routing, replacing ~20 manual routing updates per month
+        - Refactored Terraform to company standards; moved observability to new layered stack, designed reusable layers consumed by 18 Terraform modules
         - Rebuilt CloudWatch alerting and retired Slack notifications; EventBridge relay for RDS, ElastiCache and MSK events to incident.io
-        - Cut observability costs: unused metrics detection in Go (metrics catalog, Coralogix usage API), cardinality cleanup, Kyverno policies to enforce o11y standards, quota alerting
+        - Cut observability costs: unused metrics detection in Go (metrics catalog, Coralogix usage API), cardinality cleanup reduced overall metrics volume ~15%, removing ~800k active series in one sprint alone, Kyverno policies to enforce o11y standards, quota alerting
         - Contributed alerts and incidents triage to Easel, Miro's AI [software factory](https://miro.com/articles/engineering/building-miro-software-factory/): incident investigation agent, alert triage agent, on-call handover automation
         - Built services scoring via components analysis; custom Prometheus exporters in Go
         - Operated VictoriaMetrics, kube-prometheus-stack, Grafana, Fluent Bit/Logstash/MSK logging
